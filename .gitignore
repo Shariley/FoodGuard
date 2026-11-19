@@ -1,0 +1,15 @@
+# JetBrains local settings
+.idea/
+*.iml
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*~
+
+# Local and sensitive material (if added in the future)
+.env
+.env.*
+!.env.example
